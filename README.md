@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:06b6d4&height=160&section=header&text=Hi%2C%20I'm%20Dayat%20👋&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20·%20Pasuruan%2C%20East%20Java&descSize=16&descAlignY=58" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:06b6d4&height=160&section=header&text=Hi%2C%20I'm%20Dayat%20👋&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20·%20Pasuruan%2C%20East%20Java&descSize=16&descAlignY=58" width="100%" alt="Header" />
 
 <p align="center">
   <a href="https://github.com/profdayat">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=06B6D4&center=true&vCenter=true&width=520&lines=Web+Development+Enthusiast;Front-End+Web+Developer+Expert;Facilitator+at+IDCamp;Always+to+Learn+%F0%9F%92%AF" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=06B6D4&center=true&vCenter=true&width=520&lines=Full-Stack+Web+Developer;Front-End+Web+Developer+Expert;Facilitator+at+IDCamp;Always+to+Learn+%F0%9F%92%AF" alt="Typing SVG" />
   </a>
 </p>
 
@@ -16,6 +16,7 @@
 ### 🙋‍♂️ About Me
 
 - 🔭 Currently building web apps with **Vue**, **Svelte** and **Laravel**
+- 🚢 Shipping apps with **Docker**, **Redis** and CI/CD on **self-hosted GitHub runners**
 - 🌱 Deepening **JavaScript** and modern web development
 - 🎓 **Facilitator** at **[IDCamp](https://idcamp.indosatooredoo.com/)** for the **[Front-End Web Developer Expert](https://www.dicoding.com/academies/219)** class
 - 🤖 Exploring AI-powered apps, like a weather forecast chat
@@ -26,21 +27,33 @@
 
 ### 🛠️ Tech Stack
 
-**Languages**
+**🎨 Frontend**
 <br />
-<img src="https://skillicons.dev/icons?i=js,php,py,dart,java,dotnet,bash&perline=8" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=html,css,js,vue,svelte,react,tailwind,bootstrap,materialui,jquery,gatsby,webpack&perline=12" alt="Frontend" />
 
-**Frameworks & Libraries**
+**⚙️ Backend**
 <br />
-<img src="https://skillicons.dev/icons?i=vue,svelte,react,laravel,express,flutter,tailwind,bootstrap,materialui,jquery,gatsby,webpack&perline=8" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,py,java,dotnet&perline=12" alt="Backend" />
+<br />
+<img src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white" alt="Composer" />
 
-**Databases**
+**📱 Mobile**
 <br />
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,firebase&perline=8" alt="Databases" />
+<img src="https://skillicons.dev/icons?i=dart,flutter&perline=12" alt="Mobile" />
 
-**Tools & Platforms**
+**🗄️ Database & Cache**
 <br />
-<img src="https://skillicons.dev/icons?i=nodejs,docker,linux,git,github,vscode,postman,gcp,vercel,netlify,notion&perline=8" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,firebase&perline=12" alt="Database and cache" />
+
+**🚢 DevOps & CI/CD**
+<br />
+<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,bash,gcp,vercel,netlify&perline=12" alt="DevOps" />
+<br />
+<img src="https://img.shields.io/badge/GitHub_Actions-Self--Hosted_Runner-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions self-hosted runner" />
+
+**🧰 Tools**
+<br />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,notion&perline=12" alt="Tools" />
 
 ### 🚀 Featured Projects
 
@@ -54,8 +67,17 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=profdayat&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=profdayat&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=00000000" height="170" alt="Top Languages" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Top languages by commit" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Top languages by repo" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Productive time" />
 </p>
 
 <p align="center">
