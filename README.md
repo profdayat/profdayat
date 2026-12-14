@@ -54,7 +54,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=profdayat&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=00000000" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=profdayat&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" height="170" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=profdayat&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=00000000" height="170" alt="Top Languages" />
 </p>
 
