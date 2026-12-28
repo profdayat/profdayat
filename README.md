@@ -15,7 +15,7 @@
 
 ### 🙋‍♂️ About Me
 
-- 🔭 Currently building web apps with **Vue**, **Svelte** and **Laravel**
+- 🔭 Currently building fullstack web apps with **Vue**, **Svelte** and **Laravel**
 - 🚢 Shipping apps with **Docker**, **Redis** and CI/CD on **self-hosted GitHub runners**
 - 🌱 Deepening **JavaScript** and modern web development
 - 🎓 **Facilitator** at **[IDCamp](https://idcamp.indosatooredoo.com/)** for the **[Front-End Web Developer Expert](https://www.dicoding.com/academies/219)** class
